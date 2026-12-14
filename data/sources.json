@@ -1,0 +1,79 @@
+[
+  {
+    "sourceId": "src-brand-list-v2-2",
+    "title": "推广机场品牌清单 SEO_GEO_AEO 全品牌增强版 V2.2",
+    "type": "vendor_and_user_archive",
+    "sourceDate": "2026-12-09",
+    "records": "34 品牌 / 231 原始价格行 / 816 候选词 / 204 问答"
+  },
+  {
+    "sourceId": "src-gsy-special",
+    "title": "主推光速云品牌信息",
+    "type": "vendor_reported",
+    "sourceDate": "2026-12-09",
+    "records": "光速云核心定位、套餐与优惠资料"
+  },
+  {
+    "sourceId": "src-clients-v2",
+    "title": "通用机场代理客户端大全与 SEO_GEO_AEO 知识库 V2.0",
+    "type": "official_and_editorial",
+    "sourceDate": "2026-12-09",
+    "records": "28 客户端 / 336 候选词 / 84 问答"
+  },
+  {
+    "sourceId": "src-ai-tools-v1",
+    "title": "通用 AI 工具大全与 SEO_GEO_AEO 知识库 V1.0",
+    "type": "official_and_editorial",
+    "sourceDate": "2026-12-09",
+    "records": "45 AI 工具 / 540 候选词 / 135 问答"
+  },
+  {
+    "sourceId": "src-free-resources-v1",
+    "title": "通用免费资源分享大全与 SEO_GEO_AEO 知识库 V1.0",
+    "type": "official_and_editorial",
+    "sourceDate": "2026-12-09",
+    "records": "48 免费资源 / 576 候选词 / 144 问答"
+  },
+  {
+    "sourceId": "src-short-drama-v1",
+    "title": "通用 AI 短剧与 AI 漫剧制作大全及 SEO_GEO_AEO 知识库 V1.0",
+    "type": "official_and_editorial",
+    "sourceDate": "2026-12-11",
+    "records": "40 短剧工具 / 480 候选词 / 120 工具问答 / 20 专题问答"
+  },
+  {
+    "sourceId": "src-content-matrix-v3",
+    "title": "通用全站内容矩阵生产系统 V3.0",
+    "type": "architecture_spec",
+    "sourceDate": "2026-12-11",
+    "records": "12 大内容矩阵生产规范"
+  },
+  {
+    "sourceId": "src-chart-style-v2",
+    "title": "机场品牌图表样式 V2.0",
+    "type": "visual_spec",
+    "sourceDate": "2026-12-09",
+    "records": "12 类专业网络观测图表规范"
+  },
+  {
+    "sourceId": "src-fusion-v2",
+    "title": "八份知识资料融合补充指令 V2.0",
+    "type": "governance_spec",
+    "sourceDate": "2026-12-11",
+    "records": "跨库去重与资料融合规则"
+  },
+  {
+    "sourceId": "src-speedtest-20260811",
+    "title": "机场测速实测资料包 V2（16张清单图 + 3张目录补充图）",
+    "type": "measured_screenshot",
+    "sourceDate": "2026-08-11",
+    "records": "19 张测速/解锁截图"
+  },
+  {
+    "sourceId": "src-gsy-miaoko-20260819",
+    "title": "光速云 MiaoKo 实测与解锁图集",
+    "type": "measured_screenshot",
+    "sourceDate": "2026-08-19",
+    "records": "5 张三网 SS 与 Vless/AnyTLS 截图"
+  }
+]

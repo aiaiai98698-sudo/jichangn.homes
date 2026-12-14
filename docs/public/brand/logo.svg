@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" width="220" height="52" role="img" aria-label="机场鸟">
+  <defs>
+    <linearGradient id="logo-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196F65" />
+      <stop offset="100%" stop-color="#78B9A5" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="44" height="44" rx="12" fill="#F0F7F3" stroke="#DFEAE4" stroke-width="1.2" />
+  <path d="M9 32C15 29 21 24 27 14C26 22 30 25 38 20C32 27 27 32 20 35C15 37 11 35 9 32Z" fill="url(#logo-g1)" />
+  <path d="M13 26C18 22 23 17 30 11C29 16 32 19 37 17C31 22 25 26 18 28C15 29 12 27 13 26Z" fill="#E7A86F" opacity="0.92" />
+  <path d="M9 38C17 39 27 36 39 29" fill="none" stroke="#196F65" stroke-width="1.6" stroke-linecap="round" opacity="0.5" />
+  <text x="58" y="29" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#21423E" letter-spacing="1">机场鸟</text>
+  <text x="58" y="43" font-family="'Inter',system-ui,sans-serif" font-size="10.5" font-weight="500" fill="#536E66" letter-spacing="0.4">轻松连接 · 自在探索</text>
+</svg>

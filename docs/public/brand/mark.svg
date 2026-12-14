@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="机场鸟图形徽标">
+  <defs>
+    <linearGradient id="ff-bird-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196F65" />
+      <stop offset="65%" stop-color="#3C9685" />
+      <stop offset="100%" stop-color="#78B9A5" />
+    </linearGradient>
+    <linearGradient id="ff-wing-accent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E7A86F" />
+      <stop offset="100%" stop-color="#78B9A5" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#F0F7F3" stroke="#DFEAE4" stroke-width="1.5" />
+  <path d="M12 39C20 35 28 28 36 16C34 26 39 30 50 24C43 32 37 39 27 44C21 47 15 44 12 39Z" fill="url(#ff-bird-grad)" />
+  <path d="M17 32C24 27 31 20 40 12C39 19 42 22 49 20C41 26 33 32 23 35C19 36 16 34 17 32Z" fill="url(#ff-wing-accent)" opacity="0.88" />
+  <path d="M11 47C21 48 34 45 51 35" fill="none" stroke="#196F65" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+  <circle cx="46" cy="21" r="2.2" fill="#E7A86F" />
+</svg>

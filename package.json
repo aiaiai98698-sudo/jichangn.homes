@@ -1,0 +1,34 @@
+{
+  "name": "jichangn-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场鸟（jichangn.homes）中文机场推荐、品牌评测、订阅管理与网络生活指南",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/postbuild.mjs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4173",
+    "ingest": "node scripts/ingest-sources.mjs",
+    "generate:content": "node scripts/generate-content.mjs",
+    "test:unit": "node --test scripts/test-unit.mjs",
+    "audit:seo": "node scripts/audit-site.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "test:pagefind": "node scripts/test-pagefind.mjs",
+    "test:browser": "node scripts/test-browser.mjs",
+    "indexnow:dry-run": "node scripts/indexnow.mjs --dry-run",
+    "verify": "npm run test:unit && npm run audit:seo && npm run test:pagefind && npm run test:browser"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "playwright": "^1.51.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.7.3"
+  }
+}

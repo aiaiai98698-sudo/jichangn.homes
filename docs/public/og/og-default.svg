@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场鸟 jichangn.homes">
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFDFB" />
+      <stop offset="60%" stop-color="#F0F7F3" />
+      <stop offset="100%" stop-color="#DCEFEB" />
+    </linearGradient>
+    <linearGradient id="og-bird" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196F65" />
+      <stop offset="100%" stop-color="#78B9A5" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)" />
+  <circle cx="1010" cy="140" r="190" fill="#78B9A5" opacity="0.14" />
+  <circle cx="940" cy="430" r="240" fill="#E7A86F" opacity="0.12" />
+  <path d="M740 370C830 330 915 245 1005 125C985 230 1035 270 1135 205C1065 295 995 365 885 415C820 445 765 415 740 370Z" fill="url(#og-bird)" />
+  <path d="M795 295C865 245 940 175 1035 95C1020 165 1055 195 1120 175C1040 235 955 295 855 325C815 335 785 315 795 295Z" fill="#E7A86F" opacity="0.92" />
+  <path d="M710 450C830 465 980 420 1140 310" fill="none" stroke="#196F65" stroke-width="5" stroke-linecap="round" opacity="0.35" />
+  <rect x="84" y="96" width="180" height="40" rx="20" fill="#DCEFEB" />
+  <text x="174" y="122" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="600" fill="#196F65">jichangn.homes</text>
+  <text x="84" y="232" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="800" fill="#21423E">机场鸟</text>
+  <text x="84" y="302" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="600" fill="#196F65">轻松连接，自在探索。</text>
+  <text x="84" y="376" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#536E66">机场推荐 · 品牌评测 · 套餐价格 · 订阅工作台 · 流量计算</text>
+  <text x="84" y="520" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="500" fill="#536E66">中文机场推荐与轻量网络生活指南</text>
+</svg>

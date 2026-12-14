@@ -1,0 +1,866 @@
+{
+  "standard": "V6.0 Pre-Launch SEO/GEO/AEO Infrastructure",
+  "checkedAt": "2026-12-14",
+  "mode": "production-candidate (INDEXABLE !== false)",
+  "summary": {
+    "totalHtmlPages": 93,
+    "sitemapUrls": 91,
+    "brandsCount": 34,
+    "affiliateLinksChecked": 104,
+    "brokenInternalLinks": 0,
+    "brokenFragmentLinks": 0,
+    "blockersCount": 0,
+    "warningsCount": 0,
+    "pillars": {
+      "A_contentDepth": "PASS",
+      "B_technicalSeoAndIndex": "PASS",
+      "C_linksAnchorsAndUx": "PASS",
+      "D_deployAndPlatformReadiness": {
+        "localConfigAndAssets": "PASS",
+        "onlineProductionHttp": "BLOCKED (awaiting-deployment)",
+        "searchPlatformSubmission": "NOT_RUN (awaiting-deployment & authorization)"
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "urls": [
+    {
+      "url": "/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/404.html",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": false,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/about/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/network-guide/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/cost/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/rights/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ai/short-drama/workflow/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/backup/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/breezenet/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/civetnet/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/firefly/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/flycat/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/invisible/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/kuaili/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/roxi/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/speedworld/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/twilight/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/u1s1/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/weitu/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/changelog/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/android/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/ios/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/linux/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/macos/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/openwrt/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/clients/windows/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/compare/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/connect/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/contact/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/corrections/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/diagnostics/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/disclaimer/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/disclosure/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/editorial-policy/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/guides/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/intel/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/choosing/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/daily-use/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/device-setup/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/getting-started/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/management/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/renewal/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/journey/troubleshooting/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/knowledge/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/methodology/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/network/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/observe/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/offers/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/pricing/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/pricing/history/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/pricing/one-time/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/privacy/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/ranking/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/recommend/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/resources/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/scenarios/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/search/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": false,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/sitemap/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/terms/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/traffic/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/traffic/budget/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/traffic/calculator/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/traffic/multi-device/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/traffic/multiplier/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    },
+    {
+      "url": "/workspace/",
+      "robotsOk": true,
+      "canonicalOk": true,
+      "inSitemap": true,
+      "pageBrokenLinks": 0,
+      "pageBrokenAnchors": 0,
+      "status": "PASS"
+    }
+  ]
+}

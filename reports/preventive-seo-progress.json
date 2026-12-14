@@ -1,0 +1,94 @@
+{
+  "project": "机场鸟（jichangn.homes）",
+  "auditVersion": "高级预防性 SEO / GEO / AEO 全站审计 V2.0",
+  "mode": "remediated-and-retested",
+  "auditedAt": "2026-12-14 14:00 CST",
+  "environment": "local-dist-prod-candidate (INDEXABLE !== 'false', http://127.0.0.1:4173 preview + ephemeral Chromium)",
+  "coverageSummary": {
+    "totalHtmlPages": 93,
+    "sitemapUrls": 91,
+    "e3ChromiumRoutesTested": 45,
+    "e3JsDisabledRoutesTested": 10,
+    "overallWeightedCoveragePct": 85.5,
+    "overallProvisionalMeasuredScore": 94.9,
+    "provisionalNote": "未上线生产环境，CRAWL-06(BLOCKED)、GEO-05/FACT-05/UX-05/UX-06(NOT_RUN) 未计入通过，当前总分为已测维度暂定加权分。"
+  },
+  "statusCounts": {
+    "PASS": 22,
+    "FAIL": 0,
+    "WARN": 3,
+    "BLOCKED": 1,
+    "NOT_RUN": 4,
+    "N/A": 0
+  },
+  "severityCounts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 5,
+    "P3": 1
+  },
+  "remediationSummary": {
+    "RESOLVED": 3,
+    "PARTIAL": 2,
+    "PARTIAL_BLOCKED": 1,
+    "OPEN": 0
+  },
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "抓取、索引与规范化",
+      "dimWeightPct": 25.0,
+      "coveragePct": 83.3,
+      "measuredScore": 100.0
+    },
+    {
+      "id": "D2",
+      "name": "内容原创性与商业合规",
+      "dimWeightPct": 20.0,
+      "coveragePct": 100.0,
+      "measuredScore": 100.0
+    },
+    {
+      "id": "D3",
+      "name": "GEO / AEO 与内容完整性",
+      "dimWeightPct": 20.0,
+      "coveragePct": 80.0,
+      "measuredScore": 87.5
+    },
+    {
+      "id": "D4",
+      "name": "事实证据及可信度",
+      "dimWeightPct": 15.0,
+      "coveragePct": 80.0,
+      "measuredScore": 87.5
+    },
+    {
+      "id": "D5",
+      "name": "Head、Schema、SERP 与分享",
+      "dimWeightPct": 10.0,
+      "coveragePct": 100.0,
+      "measuredScore": 100.0
+    },
+    {
+      "id": "D6",
+      "name": "移动体验、性能、搜索与部署",
+      "dimWeightPct": 10.0,
+      "coveragePct": 66.7,
+      "measuredScore": 87.5
+    }
+  ],
+  "baselineHashes": {
+    "PROJECT_IDENTITY.json": "79248a7bad775493c59a58f2ce1bdf26344971154974c03eae647012db054ba9",
+    "docs/.vitepress/config.ts": "d7f1120a763d17ec1c458542583e4c293992b8988ccaeb69d50633fc65cd9825",
+    "docs/.vitepress/dist/sitemap.xml": "1a72d02dadf43eb150cf5d032c5d6d5c4d37bf0adc5e72656b14c62cbc03bea2",
+    "docs/.vitepress/dist/robots.txt": "5e286f0cdc7e2178dec5d652a600f7e19a355711d9b6fbf5f34c78431570b5db",
+    "package.json": "192bd7e6f5fbbb75c7399faca1374d9e19a7c4addff4710b9cddd2a5acccf798"
+  },
+  "blockedOrPending": [
+    "CRAWL-06",
+    "GEO-05",
+    "FACT-05",
+    "UX-05",
+    "UX-06"
+  ]
+}

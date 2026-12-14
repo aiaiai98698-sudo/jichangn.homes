@@ -1,0 +1,20 @@
+[
+  {
+    "url": "/brands/guangsuyun/",
+    "group": "brand-flagship-S",
+    "currentHan": 7892,
+    "targetHan": 8000,
+    "priority": "B",
+    "status": "OPTIONAL_REFINEMENT",
+    "note": "当前构建正文 7892 纯汉字（源码 7229 字），已高度凝练无注水，可按二期需求补齐至 8,000+ S 级建议线"
+  },
+  {
+    "url": "/pricing/history/",
+    "group": "price-history-dataset",
+    "currentSnapshots": 1,
+    "targetSnapshots": 2,
+    "priority": "B",
+    "status": "AWAITING_LIVE_CHECK",
+    "note": "当前仅含 2026-12-09 单一采样基线；待上线并人工复核官网后通过 npm/node scripts/record-price-snapshot.mjs --write 写入第二时间戳"
+  }
+]

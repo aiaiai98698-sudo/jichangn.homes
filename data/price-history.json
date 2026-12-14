@@ -1,0 +1,306 @@
+{
+  "note": "当前仓库仅含 2026-12-09 单一时间点基线报价档案，缺少两个以上可比历史时间点，故不生成假价格变化曲线。",
+  "baselineDate": "2026-12-09",
+  "snapshots": [
+    {
+      "planId": "guangsuyun-speed",
+      "brandId": "guangsuyun",
+      "name": "极速版",
+      "price": 25,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-light-yearly",
+      "brandId": "guangsuyun",
+      "name": "轻量版",
+      "price": 99,
+      "currency": "CNY",
+      "billingCycle": "yearly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-snooker-147",
+      "brandId": "guangsuyun",
+      "name": "致敬斯诺克147永久套餐",
+      "price": 147,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-stream",
+      "brandId": "guangsuyun",
+      "name": "流光版",
+      "price": 34,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-quantum",
+      "brandId": "guangsuyun",
+      "name": "量子版",
+      "price": 68,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-unlimited",
+      "brandId": "guangsuyun",
+      "name": "无界版",
+      "price": 138,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "guangsuyun-custom",
+      "brandId": "guangsuyun",
+      "name": "定制套餐",
+      "price": 680,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-8",
+      "brandId": "twilight",
+      "name": "【暮光·基础版】",
+      "price": 20,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-9",
+      "brandId": "twilight",
+      "name": "【暮光·标准版】",
+      "price": 40,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-10",
+      "brandId": "twilight",
+      "name": "【暮光·旗舰版】",
+      "price": 100,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-11",
+      "brandId": "twilight",
+      "name": "【暮光·至尊版】",
+      "price": 180,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-12",
+      "brandId": "twilight",
+      "name": "独享私人定制节点",
+      "price": 600,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-13",
+      "brandId": "twilight",
+      "name": "【暮光·年付轻量版】",
+      "price": 109,
+      "currency": "CNY",
+      "billingCycle": "yearly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-14",
+      "brandId": "twilight",
+      "name": "【暮光·不限时轻量包】",
+      "price": 219,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-15",
+      "brandId": "twilight",
+      "name": "【暮光·不限时标准包】",
+      "price": 529,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "twilight-plan-16",
+      "brandId": "twilight",
+      "name": "【暮光·不限时大容量包】",
+      "price": 959,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-17",
+      "brandId": "flycat",
+      "name": "飞猫·星耀版",
+      "price": 25,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-18",
+      "brandId": "flycat",
+      "name": "飞猫·星环版",
+      "price": 45,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-19",
+      "brandId": "flycat",
+      "name": "飞猫·银河版",
+      "price": 85,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-20",
+      "brandId": "flycat",
+      "name": "飞猫·宇宙版",
+      "price": 150,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-21",
+      "brandId": "flycat",
+      "name": "飞猫·定制套餐",
+      "price": 550,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-22",
+      "brandId": "flycat",
+      "name": "飞猫·学生版",
+      "price": 84,
+      "currency": "CNY",
+      "billingCycle": "yearly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "flycat-plan-23",
+      "brandId": "flycat",
+      "name": "飞猫·不限时套餐",
+      "price": 680,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-24",
+      "brandId": "breezenet",
+      "name": "乘风 (Riding)",
+      "price": 27,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-25",
+      "brandId": "breezenet",
+      "name": "破风 (Breaking)",
+      "price": 57,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-26",
+      "brandId": "breezenet",
+      "name": "御风 (Mastery)",
+      "price": 127,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-27",
+      "brandId": "breezenet",
+      "name": "清风 (Breeze)",
+      "price": 137,
+      "currency": "CNY",
+      "billingCycle": "yearly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-28",
+      "brandId": "breezenet",
+      "name": "信风·不限时",
+      "price": 200,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "breezenet-plan-29",
+      "brandId": "breezenet",
+      "name": "长风·不限时",
+      "price": 370,
+      "currency": "CNY",
+      "billingCycle": "one_time",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    },
+    {
+      "planId": "xingdaomeng-plan-30",
+      "brandId": "xingdaomeng",
+      "name": "星岛梦·超量150G",
+      "price": 25,
+      "currency": "CNY",
+      "billingCycle": "monthly",
+      "observedDate": "2026-12-09",
+      "verificationStatus": "user_supplied"
+    }
+  ]
+}

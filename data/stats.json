@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-14",
+  "rawArchiveCounts": {
+    "brands": 34,
+    "commercialBrands": 15,
+    "listedBrands": 19,
+    "rawPriceRows": 231,
+    "dedupPlans": 231,
+    "clients": 28,
+    "aiTools": 45,
+    "resources": 48,
+    "shortDramaTools": 40,
+    "totalRawEntities": 195,
+    "deduplicatedEntities": 179,
+    "rawKeywords": 2748,
+    "rawQuestions": 707,
+    "evidenceImages": 24,
+    "dataConflicts": 4
+  },
+  "countsByBreakdown": {
+    "brandKeywords": 816,
+    "clientKeywords": 336,
+    "aiKeywords": 540,
+    "resourceKeywords": 576,
+    "shortDramaKeywords": 480,
+    "brandQuestions": 204,
+    "clientQuestions": 84,
+    "aiQuestions": 135,
+    "resourceQuestions": 144,
+    "sdToolQuestions": 120,
+    "sdTopicQuestions": 20
+  }
+}

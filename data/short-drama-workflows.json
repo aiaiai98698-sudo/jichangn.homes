@@ -1,0 +1,124 @@
+[
+  {
+    "step": 1,
+    "id": "story",
+    "name": "故事策划",
+    "tools": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "DeepSeek",
+      "Kimi",
+      "豆包"
+    ],
+    "input": "题材定位、目标集数、人物设定",
+    "output": "分集大纲与冲突结构",
+    "review": "人工审查故事逻辑与原创版权边界"
+  },
+  {
+    "step": 2,
+    "id": "script",
+    "name": "剧本编写",
+    "tools": [
+      "Claude",
+      "ChatGPT",
+      "DeepSeek"
+    ],
+    "input": "分集大纲与对白风格",
+    "output": "分场剧本、台词与旁白",
+    "review": "核对人物动机与单集时长节奏"
+  },
+  {
+    "step": 3,
+    "id": "character",
+    "name": "角色资产与定妆",
+    "tools": [
+      "Midjourney",
+      "ChatGPT Image",
+      "FLUX",
+      "ComfyUI"
+    ],
+    "input": "人物外貌描述与服装规范",
+    "output": "三视图定妆照与固定风格参考",
+    "review": "检查五官服装一致性与肖像合规性"
+  },
+  {
+    "step": 4,
+    "id": "storyboard",
+    "name": "分镜图像",
+    "tools": [
+      "Midjourney",
+      "Adobe Firefly",
+      "Canva",
+      "FLUX"
+    ],
+    "input": "剧本分场与景别要求",
+    "output": "关键帧分镜序列图",
+    "review": "核对构图连贯性与文字/手部畸变"
+  },
+  {
+    "step": 5,
+    "id": "video",
+    "name": "视频生成",
+    "tools": [
+      "可灵AI",
+      "Seedance",
+      "Vidu",
+      "海螺AI",
+      "Runway",
+      "Google Flow"
+    ],
+    "input": "分镜参考图与运动提示词",
+    "output": "分镜视频片段（I2V/T2V/参考生视频）",
+    "review": "记录返工次数、剔除穿帮片段"
+  },
+  {
+    "step": 6,
+    "id": "audio",
+    "name": "配音与音乐",
+    "tools": [
+      "ElevenLabs",
+      "MiniMax Audio",
+      "Suno",
+      "Udio",
+      "Adobe Podcast"
+    ],
+    "input": "台词表与情绪标签",
+    "output": "角色配音音轨与背景音乐",
+    "review": "核对声音授权与BGM商用许可"
+  },
+  {
+    "step": 7,
+    "id": "edit",
+    "name": "剪辑与画质交付",
+    "tools": [
+      "剪映",
+      "CapCut",
+      "DaVinci Resolve",
+      "Adobe Premiere",
+      "Whisper",
+      "Topaz Video"
+    ],
+    "input": "筛选后的视频、音频与字幕文件",
+    "output": "成片成集与多平台分辨率版本",
+    "review": "校验音画同步、错别字与分辨率"
+  },
+  {
+    "step": 8,
+    "id": "rights",
+    "name": "权利审核与合规发行",
+    "tools": [],
+    "input": "全部素材授权与平台规则",
+    "output": "AI内容标识声明与发行档案",
+    "review": "核验小说/剧本/音乐/字体/肖像商用权"
+  },
+  {
+    "step": 9,
+    "id": "retrospective",
+    "name": "数据复盘",
+    "tools": [],
+    "input": "真实生成时长、返工率、费用明细",
+    "output": "成本与生产效率复盘记录",
+    "review": "区分实测记录与估算模型，不虚构收益"
+  }
+]

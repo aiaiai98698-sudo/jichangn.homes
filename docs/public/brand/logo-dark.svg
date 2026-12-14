@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" width="220" height="52" role="img" aria-label="机场鸟">
+  <rect x="2" y="4" width="44" height="44" rx="12" fill="#18322E" stroke="#2D5750" stroke-width="1.2" />
+  <path d="M9 32C15 29 21 24 27 14C26 22 30 25 38 20C32 27 27 32 20 35C15 37 11 35 9 32Z" fill="#78B9A5" />
+  <path d="M13 26C18 22 23 17 30 11C29 16 32 19 37 17C31 22 25 26 18 28C15 29 12 27 13 26Z" fill="#E7A86F" />
+  <path d="M9 38C17 39 27 36 39 29" fill="none" stroke="#DCEFEB" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+  <text x="58" y="29" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="1">机场鸟</text>
+  <text x="58" y="43" font-family="'Inter',system-ui,sans-serif" font-size="10.5" font-weight="500" fill="#A9CEC4" letter-spacing="0.4">jichangn.homes</text>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "projectVersion": "V34.0",
+  "domain": "https://jichangn.homes",
+  "hostname": "jichangn.homes",
+  "brandNameZh": "机场鸟",
+  "brandNameEn": "",
+  "tagline": "轻松连接，自在探索。",
+  "subtitle": "机场推荐、网络订阅、品牌评测与使用指南。",
+  "positioning": "中文机场推荐与轻量网络生活指南。",
+  "flagshipBrandSlug": "guangsuyun",
+  "flagshipBrandName": "光速云",
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "watermark": "机场鸟 · jichangn.homes",
+  "defaultIndexable": true,
+  "visualSystem": "Feather Flow",
+  "language": "zh-CN",
+  "deployment": {
+    "primary": "apache",
+    "fallback": "cloudflare-pages",
+    "outputDir": "docs/.vitepress/dist"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "conflictId": "conflict-gsy-plan-count",
+    "entityId": "guangsuyun",
+    "field": "plans",
+    "sourceA": {
+      "name": "主推光速云品牌信息.txt",
+      "value": "详细列出 4 档（147元永久/99元年付/25元月付/680元定制）"
+    },
+    "sourceB": {
+      "name": "推广机场品牌清单 V2.2",
+      "value": "列出全部 7 档（含流光版 34元、量子版 68元、无界版 138元）"
+    },
+    "resolution": "全品牌评测页保留全部 7 档完整记录，首页按 V34.0 固定展示 3 档代表套餐（极速版/轻量版/147元一次性），并标注各档来源。"
+  },
+  {
+    "conflictId": "conflict-gsy-speed-records",
+    "entityId": "guangsuyun",
+    "field": "performance",
+    "sourceA": {
+      "name": "品牌文字历史记录（2026-10-19）",
+      "value": "香港 22ms/529Mbps 等文字记录，无截图与完整测试环境"
+    },
+    "sourceB": {
+      "name": "2026-08-11 & 2026-08-19 实测截图集",
+      "value": "MAI-TEST-BOT 截图（2026-08-11）与 MiaoKo 5张解锁测速截图（2026-08-19，含三网SS与70节点Vless）"
+    },
+    "resolution": "两者分栏单独展示，严禁混同，并均注明采集日期、工具版本与单日快照局限。"
+  },
+  {
+    "conflictId": "conflict-kexinyun-date",
+    "entityId": "kexinyun",
+    "field": "measurementDate",
+    "sourceA": {
+      "name": "可信云-节点测速实测.png 图像底部",
+      "value": "仅显示 15:32:35 CST，完整年月日被裁切或未清晰显示"
+    },
+    "sourceB": {
+      "name": "speedtest-manifest.json",
+      "value": "dateConfidence: date-inferred-from-batch-time-visible-in-image (暂记 2026-08-11)"
+    },
+    "resolution": "按原始说明标注为“按批次暂记 2026-08-11，正式发布前需复核原始测试记录”。"
+  },
+  {
+    "conflictId": "conflict-package-extra-images",
+    "entityId": "worryfree / breezenet",
+    "field": "evidencePackageScope",
+    "sourceA": {
+      "name": "speedtest-manifest.json",
+      "value": "清单登记 16 张 PNG"
+    },
+    "sourceB": {
+      "name": "测速资料包目录实际文件",
+      "value": "另含 微风-节点测速实测.png（2026-07-19）、无忧链接.jpg 与 无忧链接2.jpg（2026-07-18）共 3 张"
+    },
+    "resolution": "按用户确认方案全部纳入只读证据库，并在元数据明确标注“目录实存补充文件（非2026-08-11清单16图批次）”。"
+  }
+]

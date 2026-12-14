@@ -1,0 +1,117 @@
+{
+  "reusedInShortDrama": [
+    {
+      "shortDramaCode": "SD-001",
+      "shortDramaId": "sd-chatgpt",
+      "canonicalEntityId": "ai-chatgpt",
+      "name": "ChatGPT"
+    },
+    {
+      "shortDramaCode": "SD-002",
+      "shortDramaId": "sd-claude",
+      "canonicalEntityId": "ai-claude",
+      "name": "Claude"
+    },
+    {
+      "shortDramaCode": "SD-003",
+      "shortDramaId": "sd-gemini",
+      "canonicalEntityId": "ai-gemini",
+      "name": "Gemini"
+    },
+    {
+      "shortDramaCode": "SD-004",
+      "shortDramaId": "sd-deepseek",
+      "canonicalEntityId": "ai-deepseek",
+      "name": "DeepSeek"
+    },
+    {
+      "shortDramaCode": "SD-005",
+      "shortDramaId": "sd-kimi",
+      "canonicalEntityId": "ai-kimi",
+      "name": "Kimi"
+    },
+    {
+      "shortDramaCode": "SD-006",
+      "shortDramaId": "sd-doubao",
+      "canonicalEntityId": "ai-doubao",
+      "name": "豆包"
+    },
+    {
+      "shortDramaCode": "SD-007",
+      "shortDramaId": "sd-midjourney",
+      "canonicalEntityId": "ai-midjourney",
+      "name": "Midjourney"
+    },
+    {
+      "shortDramaCode": "SD-008",
+      "shortDramaId": "sd-chatgpt-image",
+      "canonicalEntityId": "ai-chatgpt-image",
+      "name": "ChatGPT Image"
+    },
+    {
+      "shortDramaCode": "SD-009",
+      "shortDramaId": "sd-firefly",
+      "canonicalEntityId": "ai-adobe-firefly",
+      "name": "Adobe Firefly"
+    },
+    {
+      "shortDramaCode": "SD-010",
+      "shortDramaId": "sd-canva",
+      "canonicalEntityId": "ai-canva",
+      "name": "Canva"
+    },
+    {
+      "shortDramaCode": "SD-011",
+      "shortDramaId": "sd-flux",
+      "canonicalEntityId": "ai-flux",
+      "name": "FLUX"
+    },
+    {
+      "shortDramaCode": "SD-019",
+      "shortDramaId": "sd-runway",
+      "canonicalEntityId": "ai-runway",
+      "name": "Runway"
+    },
+    {
+      "shortDramaCode": "SD-028",
+      "shortDramaId": "sd-elevenlabs",
+      "canonicalEntityId": "ai-elevenlabs",
+      "name": "ElevenLabs"
+    },
+    {
+      "shortDramaCode": "SD-030",
+      "shortDramaId": "sd-suno",
+      "canonicalEntityId": "ai-suno",
+      "name": "Suno"
+    },
+    {
+      "shortDramaCode": "SD-031",
+      "shortDramaId": "sd-udio",
+      "canonicalEntityId": "ai-udio",
+      "name": "Udio"
+    },
+    {
+      "shortDramaCode": "SD-032",
+      "shortDramaId": "sd-audacity",
+      "canonicalEntityId": "audacity",
+      "name": "Audacity"
+    }
+  ],
+  "strictlySeparatedPairs": [
+    {
+      "a": "即梦AI (ai-jimeng)",
+      "b": "Seedance (sd-seedance)",
+      "reason": "创作平台产品与视频生成模型属于不同实体层级"
+    },
+    {
+      "a": "Google Flow (ai-google-flow)",
+      "b": "Veo (sd-google-flow / veo-model)",
+      "reason": "编排工作台入口与底层生成模型不得混同"
+    },
+    {
+      "a": "剪映 (sd-jianying)",
+      "b": "CapCut (sd-capcut)",
+      "reason": "中文国内版与国际版权益、计费及登录体系独立"
+    }
+  ]
+}

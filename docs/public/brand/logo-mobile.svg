@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 40" width="132" height="40" role="img" aria-label="机场鸟">
+  <rect x="1" y="2" width="36" height="36" rx="10" fill="#F0F7F3" stroke="#DFEAE4" stroke-width="1" />
+  <path d="M7 26C12 23 17 19 22 11C21 17 24 20 31 16C26 21 22 26 16 28C12 30 8 28 7 26Z" fill="#196F65" />
+  <path d="M10 21C14 18 19 13 24 9C23 13 26 15 30 14C25 18 20 21 14 23C11 24 9 22 10 21Z" fill="#E7A86F" />
+  <text x="45" y="26" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="19" font-weight="700" fill="#21423E" letter-spacing="0.8">机场鸟</text>
+</svg>

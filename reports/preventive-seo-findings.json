@@ -1,0 +1,131 @@
+[
+  {
+    "issueId": "SEO-V2-001",
+    "severity": "P2",
+    "checkId": "CONT-05",
+    "scope": "站内锚点链接（首页 4 处 + 安卓客户端页 1 处）",
+    "url": [
+      "/",
+      "/clients/android/"
+    ],
+    "file": [
+      "docs/.vitepress/theme/components/HomePage.vue",
+      "scripts/content-modules/cluster-clients.mjs"
+    ],
+    "selector": "a[href*='#']",
+    "expected": "所有带 #fragment 的站内跳转均能在目标页面匹配到对应元素 id",
+    "actual": "5 处链接失效：/ -> /network/#iepl, /network/#vless, /network/#tun, /network/#multiplier；/clients/android/ -> /clients/#clash-meta-android",
+    "evidencePath": "reports/Preventive_SEO_Audit_Report.md#finding-001",
+    "status": "RESOLVED",
+    "recommendedFix": "在 /network/ 与 /clients/ 对应章节标题或卡片容器补充显式 id 锚点（如 <span id=\"iepl\"></span>）或将 href 修正为实际渲染锚点。",
+    "retest": "2026-12-14 复测 PASS：已于 /network/ 补充 iepl/vless/tun 锚点、首页倍率链直达 /traffic/multiplier/、/clients/android/ 修正为 #clash-meta-for-android；全站复扫 brokenFragmentLinks = 0。",
+    "rollback": "若显式锚点影响默认 TOC 链接，保留现有 VitePress 自动标题 id，改为修改来源 href。"
+  },
+  {
+    "issueId": "SEO-V2-002",
+    "severity": "P2",
+    "checkId": "CRAWL-05",
+    "scope": "HTML 网站地图（/sitemap/）页面内链覆盖",
+    "url": [
+      "/sitemap/"
+    ],
+    "file": [
+      "scripts/generate-content.mjs"
+    ],
+    "selector": ".ff-doc-body a[href='/brands/']",
+    "expected": "除 404 与 /search/ 外的全部规范公开一级/二级页均应在 /sitemap/ 正文列出",
+    "actual": "/sitemap/ 正文列出了 34 家单个品牌页链接与 44 个专题，但遗漏了一级枢纽页 /brands/ 的显式正文链接（虽可在页眉页脚访问）。",
+    "evidencePath": "reports/site-url-inventory.csv",
+    "status": "RESOLVED",
+    "recommendedFix": "在 scripts/generate-content.mjs 生成 docs/sitemap/index.md 时补全 [全品牌 34 家数据库枢纽](/brands/) 条目。",
+    "retest": "2026-12-14 复测 PASS：已于 /sitemap/ 补全 /brands/ 与 /search/ 入口；静态核查 /sitemap/ 覆盖全部 91 条规范公开 URL + /search/（仅合理排除 /404.html 与自引用）。",
+    "rollback": "纯静态列表增补 1 条链接，无副作用可直接回退。"
+  },
+  {
+    "issueId": "SEO-V2-003",
+    "severity": "P2",
+    "checkId": "CONT-05",
+    "scope": "/search/ 独立搜索页可达性",
+    "url": [
+      "/search/"
+    ],
+    "file": [
+      "docs/.vitepress/theme/components/SiteHeader.vue",
+      "scripts/generate-content.mjs"
+    ],
+    "selector": "a[href='/search/']",
+    "expected": "全站至少存在一处可读 <a> 导航可达或搜索弹窗底部提供直达说明，避免仅靠 JS 按钮存在孤立路由",
+    "actual": "/search/ 的站内入链 inLinks = 0（BFS 深度 = -1），因页眉搜索使用 <button class=\"ff-search-trigger\"> 唤起弹窗；但 /search/ 自身设为 noindex, nofollow，属有意排除索引。",
+    "evidencePath": "reports/site-url-inventory.csv",
+    "status": "RESOLVED",
+    "recommendedFix": "保持 /search/ 为 noindex, nofollow 与禁止入 Sitemap，在 /sitemap/ 底部说明或搜索弹窗底部补充直达 /search/ 链接。",
+    "retest": "2026-12-14 复测 PASS：SearchDialog 提示栏与 /sitemap/ 已补充直达 /search/ 链接（/search/ 仍锁定 noindex, nofollow），全站 unreachablePages = 0。",
+    "rollback": "若希望严控搜索入口仅作弹窗，可保持现状并确认 robots/meta 正确。"
+  },
+  {
+    "issueId": "SEO-V2-004",
+    "severity": "P2",
+    "checkId": "GEO-04",
+    "scope": "旗舰品牌页 /brands/guangsuyun/ 篇幅梯度 & 单期价格基线",
+    "url": [
+      "/brands/guangsuyun/",
+      "/pricing/history/"
+    ],
+    "file": [
+      "scripts/generate-content.mjs",
+      "data/price-history.json"
+    ],
+    "selector": ".ff-doc-body",
+    "expected": "光速云旗舰深评达 V34.0 S 级 8,000–15,000 字参考范围；历史价格累计 2 个以上独立人工实测时间戳以启用多点曲线",
+    "actual": "/brands/guangsuyun/ 当前构建正文 4,775 纯汉字（事实准确无注水）；data/price-history.json 仅有 2026-12-09 单一时间点基线，暂无真实第二期对照数据。",
+    "evidencePath": "reports/site-content-depth-audit.csv",
+    "status": "PARTIAL",
+    "recommendedFix": "1) 扩写光速云 7 档套餐多水位成本、MiaoKo 截图解读与客户端落地方案；2) 完成官网二期实时结账复核后，用 scripts/record-price-snapshot.mjs --write 记录第二时间点。",
+    "retest": "2026-12-14 部分完成：光速云已由 4,775 构建汉字扩充至 7,889 构建汉字（+3,114 字，0 重复段落/H2），极接近 8,000 字参考线；价格二期快照仍按实诚原则留待外部实地采样后补充。",
+    "rollback": "保持现有诚实单期展示，绝不虚构历史趋势或注水正文。"
+  },
+  {
+    "issueId": "SEO-V2-005",
+    "severity": "P2",
+    "checkId": "CRAWL-06",
+    "scope": "生产托管 HTTP / Apache .htaccess 目录路由实机行为（BLOCKED）",
+    "url": [
+      "https://jichangn.homes/*"
+    ],
+    "file": [
+      "deployment/apache/.htaccess",
+      "deployment/apache/jichangn.homes.vhost.conf"
+    ],
+    "selector": "RewriteRule ^(.+?)/?$ /$1.html [L]",
+    "expected": "正式部署后 HTTPS、www→主域 301、cleanUrls（无尾斜杠/有尾斜杠）、404 状态码与安全头一次命中且无多跳重定向",
+    "actual": "当前仅完成本地静态构建与 Node 预览验收（CRAWL-06/UX-05/UX-06 为 BLOCKED/NOT_RUN）；另审阅 .htaccess 第 17 行 cleanUrls 规则仅检测 .html 而非目录 index.html，无尾斜杠请求将依赖 mod_dir 额外跳转。",
+    "evidencePath": "reports/Preventive_SEO_Audit_Report.md#finding-005",
+    "status": "PARTIAL_BLOCKED",
+    "recommendedFix": "在 .htaccess 补充目录 index.html 单跳尾斜杠重写规则，并于获得部署授权后执行公网 Apache/Cloudflare 实机测试。",
+    "retest": "2026-12-14 部分更新：.htaccess 已于第 11–13 行新增无尾斜杠真实目录一步直达 https://jichangn.homes/.../ 重写防双跳；公网 HTTP 状态实测仍受未上线环境限制保持 BLOCKED。",
+    "rollback": "保留当前已通过 VitePress 静态目录结构验证的配置模板。"
+  },
+  {
+    "issueId": "SEO-V2-006",
+    "severity": "P3",
+    "checkId": "UX-02",
+    "scope": "VitePress 客户端构建模块警告与 Pagefind 少数长尾词 Top1 排序优化",
+    "url": [
+      "/",
+      "/diagnostics/",
+      "/network/"
+    ],
+    "file": [
+      "docs/.vitepress/theme/components/HomePage.vue",
+      "docs/.vitepress/theme/index.ts"
+    ],
+    "selector": "rollup dynamic/static import + Pagefind ranking",
+    "expected": "构建零双导入模块提示，且故障/协议核心词首位命中最对口专题页",
+    "actual": "1) FeaturedBrand.vue 与 DataChartSvg.vue 同时被 HomePage.vue 静态导入及 index.ts 异步导入；2) Pagefind 16 词均正常命中，但“节点超时”第 1 位指向 /traffic/budget/（而非 /diagnostics/），“IEPL”第 1 位指向 /compare/（而非 /network/）。",
+    "evidencePath": "reports/Preventive_SEO_Audit_Report.md#finding-006",
+    "status": "PARTIAL",
+    "recommendedFix": "1) 将 index.ts/Layout.vue 中的 FeaturedBrand 与 DataChartSvg 改为与首页一致的静态引用消除 Vite 提示；2) 为 /diagnostics/ 与 /network/ 核心定义段补充 data-pagefind-weight。",
+    "retest": "2026-12-14 部分完成：客户端打包警告已彻底归 0（最大 chunk 119.3 KB）；Pagefind 已扩容至 73,723 词 16/16 命中，“节点超时”等少数多字分词首位仍受高频词频影响，可作为后续权重微调项。",
+    "rollback": "不影响功能与首屏加载，可随时还原。"
+  }
+]

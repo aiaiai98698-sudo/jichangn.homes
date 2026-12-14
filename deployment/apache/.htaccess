@@ -1,0 +1,62 @@
+# 机场鸟（jichangn.homes）Apache 主静态部署配置
+# 对应构建产物目录：docs/.vitepress/dist/
+
+Options -Indexes +FollowSymLinks
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+# 强制规范 HTTPS 与主域名（禁用其他站点历史域名跳转；真实目录路由一步规整尾斜杠防双跳）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^jichangn\.homes$ [NC]
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f
+  RewriteRule ^(.*[^/])$ https://jichangn.homes/$1/ [R=301,L]
+
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^jichangn\.homes$ [NC]
+  RewriteRule ^ https://jichangn.homes%{REQUEST_URI} [R=301,L]
+
+  # cleanUrls 与目录路由支持：若存在对应目录 index.html 或 .html 文件则直出，否则保留真实 404 状态
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}.html -f
+  RewriteRule ^(.+?)/?$ /$1.html [L]
+</IfModule>
+
+# 安全与基础响应头
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^(robots\.txt)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(sitemap\.xml|rss\.xml)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|woff2|svg|webp|png|jpg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# 正确的 MIME 类型（含 Pagefind wasm/pf 索引分片）
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType image/webp .webp
+  AddType application/xml .xml
+  AddType text/javascript .js .mjs
+</IfModule>
+
+# Gzip / Brotli 压缩
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# 开发/测试期可选访问保护（由运维按需开启，禁止未经授权直接拦截正式流量）
+# AuthType Basic
+# AuthName "Jichangn Staging"
+# AuthUserFile /etc/apache2/.htpasswd-jichangn
+# Require valid-user

@@ -1,0 +1,43 @@
+{
+  "project": "机场鸟（jichangn.homes）",
+  "standard": "上线前搜索引擎 SEO/GEO/AEO 基础设施初始化 V6.0",
+  "domain": "https://jichangn.homes",
+  "domainSource": "PROJECT_IDENTITY.json + V34.0 用户总控指令",
+  "stage": "awaiting-deployment",
+  "updatedAt": "2026-12-14",
+  "environmentMatrix": {
+    "local_preview": {
+      "status": "PASS",
+      "url": "http://127.0.0.1:4173/",
+      "notes": "本地静态产物预览正常返回 HTTP 200，Pagefind 与交互组件可用"
+    },
+    "local_prod_candidate": {
+      "status": "PASS",
+      "indexPolicy": "INDEXABLE !== 'false' (staging override tested with INDEXABLE=false)",
+      "notes": "93 个 HTML 文件、91 个 Sitemap URL、双索引态审计 P0=0 / P1=0、6/6 单测 PASS、10 视口 E2E PASS"
+    },
+    "online_production_http": {
+      "status": "BLOCKED",
+      "reason": "未获得生产服务器/CDN部署权限，公网域名尚未实际部署上线"
+    },
+    "search_platform_verification": {
+      "status": "NOT_RUN",
+      "reason": "需完成生产部署与域名可用后由站长登录 GSC/Bing/百度/神马完成所有权验证与提交"
+    }
+  },
+  "inheritedArtifacts": [
+    "reports/Preventive_SEO_Audit_Report.md",
+    "reports/site-url-inventory.csv",
+    "reports/site-content-depth-audit.csv",
+    "reports/preventive-seo-findings.json",
+    "reports/preventive-seo-progress.json"
+  ],
+  "remediationFindingsRef": {
+    "SEO-V2-001": "RESOLVED",
+    "SEO-V2-002": "RESOLVED",
+    "SEO-V2-003": "RESOLVED",
+    "SEO-V2-004": "PARTIAL (flagship=7889 built Han; price-history awaiting second live check)",
+    "SEO-V2-005": "PARTIAL_BLOCKED (.htaccess single-hop added; live host awaiting deployment)",
+    "SEO-V2-006": "PARTIAL (0 build dual-import warnings; Pagefind weighting active)"
+  }
+}

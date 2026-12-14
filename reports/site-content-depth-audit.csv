@@ -1,0 +1,94 @@
+url,pageType,sourceFile,sourceHanChars,builtHanChars,compressionRatio,sourceH2Count,builtH2Count,titleLen,descLen,notes
+/404.html,404,docs/404.md,5,8,1.6,0,0,14,28,Utility/policy concise page exception
+/about/,trust-policy,docs/about/index.md,154,154,1,0,0,37,49,Utility/policy concise page exception
+/ai/,L1-hub,docs/ai/index.md,11120,11120,1,7,7,38,69,L1>=9500 PASS
+/ai/network-guide/,L2-cluster,docs/ai/network-guide/index.md,7665,7551,0.99,9,9,36,85,L2>=7500 PASS
+/ai/short-drama/cost/,L2-cluster,docs/ai/short-drama/cost/index.md,7587,7363,0.97,10,10,38,84,L2>=7500 PASS
+/ai/short-drama/,L2-cluster,docs/ai/short-drama/index.md,10144,10144,1,7,7,37,78,L2>=7500 PASS
+/ai/short-drama/rights/,L2-cluster,docs/ai/short-drama/rights/index.md,7632,7476,0.98,9,9,36,84,L2>=7500 PASS
+/ai/short-drama/workflow/,L2-cluster,docs/ai/short-drama/workflow/index.md,8494,8429,0.99,10,10,34,84,L2>=7500 PASS
+/backup/,L2-cluster,docs/backup/index.md,7821,7821,1,11,11,35,70,L2>=7500 PASS
+/brands/breezenet/,brand-review,docs/brands/breezenet/index.md,2219,2415,1.09,8,8,34,128,OK
+/brands/civetnet/,brand-review,docs/brands/civetnet/index.md,1516,1719,1.13,6,6,39,140,OK
+/brands/dalaoyun/,brand-review,docs/brands/dalaoyun/index.md,1747,1805,1.03,8,8,33,80,OK
+/brands/edgenova/,brand-review,docs/brands/edgenova/index.md,1586,1644,1.04,6,6,38,117,OK
+/brands/ermaoyun/,brand-review,docs/brands/ermaoyun/index.md,2165,2376,1.1,8,8,37,110,OK
+/brands/firefly/,brand-review,docs/brands/firefly/index.md,1744,1802,1.03,6,6,41,141,OK
+/brands/flashleap/,brand-review,docs/brands/flashleap/index.md,1301,1359,1.04,6,6,35,113,OK
+/brands/flycat/,brand-review,docs/brands/flycat/index.md,2327,2538,1.09,8,8,34,116,OK
+/brands/globalcloud/,brand-review,docs/brands/globalcloud/index.md,1472,1674,1.14,6,6,45,163,OK
+/brands/guangnianti/,brand-review,docs/brands/guangnianti/index.md,1766,1977,1.12,8,8,36,78,OK
+/brands/guangsuyun/,brand-flagship,docs/brands/guangsuyun/index.md,7229,7889,1.09,13,13,39,121,Flagship S-tier reference 8000-15000 (currently 4775 built Han chars)
+/brands/huanqiuti/,brand-review,docs/brands/huanqiuti/index.md,1115,1173,1.05,6,6,33,76,OK
+/brands/,L1-hub,docs/brands/index.md,14908,14908,1,8,8,28,78,L1>=9500 PASS
+/brands/invisible/,brand-review,docs/brands/invisible/index.md,2278,2327,1.02,8,8,36,114,OK
+/brands/jilianyun/,brand-review,docs/brands/jilianyun/index.md,1814,2025,1.12,8,8,34,75,OK
+/brands/kexinyun/,brand-review,docs/brands/kexinyun/index.md,1285,1496,1.16,6,6,37,76,OK
+/brands/kuaili/,brand-review,docs/brands/kuaili/index.md,2211,2421,1.09,8,8,33,111,OK
+/brands/lingdongcloud/,brand-review,docs/brands/lingdongcloud/index.md,1961,2010,1.02,6,6,42,118,OK
+/brands/liulianyun/,brand-review,docs/brands/liulianyun/index.md,1147,1205,1.05,6,6,32,73,OK
+/brands/roxi/,brand-review,docs/brands/roxi/index.md,2183,2232,1.02,8,8,36,128,OK
+/brands/shandianshu/,brand-review,docs/brands/shandianshu/index.md,1110,1168,1.05,6,6,32,76,OK
+/brands/shenxing/,brand-review,docs/brands/shenxing/index.md,1130,1188,1.05,6,6,36,84,OK
+/brands/sogoyun/,brand-review,docs/brands/sogoyun/index.md,1494,1694,1.13,6,6,35,151,OK
+/brands/speedworld/,brand-review,docs/brands/speedworld/index.md,1866,2076,1.11,8,8,37,79,OK
+/brands/tiziyun/,brand-review,docs/brands/tiziyun/index.md,1178,1236,1.05,6,6,37,80,OK
+/brands/twilight/,brand-review,docs/brands/twilight/index.md,2296,2354,1.03,8,8,34,125,OK
+/brands/u1s1/,brand-review,docs/brands/u1s1/index.md,2066,2274,1.1,8,8,41,112,OK
+/brands/wavenet/,brand-review,docs/brands/wavenet/index.md,1822,1871,1.03,6,6,40,120,OK
+/brands/weitu/,brand-review,docs/brands/weitu/index.md,2455,2666,1.09,8,8,37,143,OK
+/brands/worryfree/,brand-review,docs/brands/worryfree/index.md,1525,1780,1.17,6,6,37,107,OK
+/brands/xiaoming-cloud/,brand-review,docs/brands/xiaoming-cloud/index.md,1156,1214,1.05,6,6,37,114,OK
+/brands/xingdaomeng/,brand-review,docs/brands/xingdaomeng/index.md,2406,2617,1.09,8,8,30,105,OK
+/brands/yifanyun/,brand-review,docs/brands/yifanyun/index.md,1415,1626,1.15,6,6,35,136,OK
+/brands/yunjiexian/,brand-review,docs/brands/yunjiexian/index.md,1150,1208,1.05,6,6,31,76,OK
+/brands/yuzoucloud/,brand-review,docs/brands/yuzoucloud/index.md,1330,1541,1.16,6,6,38,74,OK
+/changelog/,trust-policy,docs/changelog/index.md,254,254,1,1,1,10,47,Utility/policy concise page exception
+/clients/android/,L2-cluster,docs/clients/android/index.md,7635,7635,1,6,6,51,71,L2>=7500 PASS
+/clients/,L1-hub,docs/clients/index.md,12871,12871,1,7,7,30,113,L1>=9500 PASS
+/clients/ios/,L2-cluster,docs/clients/ios/index.md,7717,7712,1,5,5,48,77,L2>=7500 PASS
+/clients/linux/,L2-cluster,docs/clients/linux/index.md,7513,7420,0.99,6,6,47,106,L2>=7500 PASS
+/clients/macos/,L2-cluster,docs/clients/macos/index.md,7800,7739,0.99,5,5,46,107,L2>=7500 PASS
+/clients/openwrt/,L2-cluster,docs/clients/openwrt/index.md,7595,7530,0.99,6,6,58,124,L2>=7500 PASS
+/clients/windows/,L2-cluster,docs/clients/windows/index.md,7516,7439,0.99,5,5,37,94,L2>=7500 PASS
+/compare/,L2-cluster,docs/compare/index.md,8386,8374,1,6,6,31,70,L2>=7500 PASS
+/connect/,L2-cluster,docs/connect/index.md,7598,7481,0.98,14,14,54,90,L2>=7500 PASS
+/contact/,trust-policy,docs/contact/index.md,102,102,1,0,0,8,44,Utility/policy concise page exception
+/corrections/,trust-policy,docs/corrections/index.md,115,115,1,0,0,15,33,Utility/policy concise page exception
+/diagnostics/,L2-cluster,docs/diagnostics/index.md,7615,7077,0.93,9,9,37,71,L2>=7500 PASS
+/disclaimer/,trust-policy,docs/disclaimer/index.md,153,153,1,0,0,8,38,Utility/policy concise page exception
+/disclosure/,trust-policy,docs/disclosure/index.md,186,186,1,0,0,17,33,Utility/policy concise page exception
+/editorial-policy/,trust-policy,docs/editorial-policy/index.md,104,104,1,0,0,13,47,Utility/policy concise page exception
+/guides/,L2-cluster,docs/guides/index.md,7625,7318,0.96,14,14,54,108,L2>=7500 PASS
+/,home,docs/index.md,0,3004,1,0,8,23,80,OK
+/intel/,L2-cluster,docs/intel/index.md,7849,7849,1,10,10,40,68,L2>=7500 PASS
+/journey/choosing/,L2-cluster,docs/journey/choosing/index.md,9355,9303,0.99,11,11,37,72,L2>=7500 PASS
+/journey/daily-use/,L2-cluster,docs/journey/daily-use/index.md,7595,7557,0.99,14,14,35,61,L2>=7500 PASS
+/journey/device-setup/,L2-cluster,docs/journey/device-setup/index.md,7671,7604,0.99,14,14,38,89,L2>=7500 PASS
+/journey/getting-started/,L2-cluster,docs/journey/getting-started/index.md,7799,7776,1,11,11,35,72,L2>=7500 PASS
+/journey/,L1-hub,docs/journey/index.md,9746,9691,0.99,14,14,36,87,L1>=9500 PASS
+/journey/management/,L2-cluster,docs/journey/management/index.md,7606,7512,0.99,14,14,30,70,L2>=7500 PASS
+/journey/renewal/,L2-cluster,docs/journey/renewal/index.md,7513,7460,0.99,11,11,32,59,L2>=7500 PASS
+/journey/troubleshooting/,L2-cluster,docs/journey/troubleshooting/index.md,7560,7421,0.98,12,12,31,77,L2>=7500 PASS
+/knowledge/,L1-hub,docs/knowledge/index.md,9803,9854,1.01,11,11,34,82,L1>=9500 PASS
+/methodology/,trust-policy,docs/methodology/index.md,226,226,1,0,0,15,43,Utility/policy concise page exception
+/network/,L2-cluster,docs/network/index.md,7718,7617,0.99,13,13,51,118,L2>=7500 PASS
+/observe/,L2-cluster,docs/observe/index.md,9960,9940,1,9,9,36,112,L2>=7500 PASS
+/offers/,L2-cluster,docs/offers/index.md,7541,7518,1,9,9,33,82,L2>=7500 PASS
+/pricing/history/,L2-cluster,docs/pricing/history/index.md,8149,8111,1,15,15,31,76,L2>=7500 PASS
+/pricing/,L2-cluster,docs/pricing/index.md,7795,7790,1,6,6,31,61,L2>=7500 PASS
+/pricing/one-time/,L2-cluster,docs/pricing/one-time/index.md,7935,7854,0.99,14,14,36,80,L2>=7500 PASS
+/privacy/,trust-policy,docs/privacy/index.md,242,242,1,0,0,17,66,Utility/policy concise page exception
+/ranking/,L2-cluster,docs/ranking/index.md,8430,8429,1,10,10,26,77,L2>=7500 PASS
+/recommend/,L1-hub,docs/recommend/index.md,13753,13752,1,9,9,30,79,L1>=9500 PASS
+/resources/,L2-cluster,docs/resources/index.md,9574,9565,1,8,8,38,90,L2>=7500 PASS
+/scenarios/,L2-cluster,docs/scenarios/index.md,9480,9472,1,11,11,27,72,L2>=7500 PASS
+/search/,search,docs/search/index.md,78,62,0.79,0,0,25,42,Utility/policy concise page exception
+/sitemap/,trust-policy,docs/sitemap/index.md,365,365,1,3,3,13,35,Utility/policy concise page exception
+/terms/,trust-policy,docs/terms/index.md,135,135,1,0,0,8,35,Utility/policy concise page exception
+/traffic/budget/,L2-cluster,docs/traffic/budget/index.md,7615,7526,0.99,15,15,37,77,L2>=7500 PASS
+/traffic/calculator/,L2-cluster,docs/traffic/calculator/index.md,7839,7618,0.97,15,15,36,79,L2>=7500 PASS
+/traffic/,L1-hub,docs/traffic/index.md,9512,9520,1,15,15,31,78,L1>=9500 PASS
+/traffic/multi-device/,L2-cluster,docs/traffic/multi-device/index.md,7801,7749,0.99,13,13,33,67,L2>=7500 PASS
+/traffic/multiplier/,L2-cluster,docs/traffic/multiplier/index.md,7789,7592,0.97,15,15,39,76,L2>=7500 PASS
+/workspace/,L1-hub,docs/workspace/index.md,10125,9911,0.98,14,14,34,100,L1>=9500 PASS

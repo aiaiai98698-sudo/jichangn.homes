@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="机场鸟 favicon">
+  <defs>
+    <linearGradient id="fav-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196F65" />
+      <stop offset="100%" stop-color="#78B9A5" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#196F65" />
+  <path d="M12 40C21 36 29 28 37 15C35 26 40 30 52 24C44 33 37 40 27 45C21 48 15 45 12 40Z" fill="#FFFFFF" />
+  <path d="M18 32C25 27 32 20 41 12C40 19 43 22 49 20C41 26 33 32 23 35C19 36 16 34 18 32Z" fill="#E7A86F" />
+  <circle cx="47" cy="21" r="2.4" fill="#DCEFEB" />
+</svg>
